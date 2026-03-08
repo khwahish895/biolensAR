@@ -1,0 +1,7 @@
+{
+  "name": "BioLens AR - AI Nature Identifier",
+  "description": "An advanced AR-powered identification tool for plants and animals using Gemini AI. Discover species, learn fun facts, and track your nature journal with real-time camera overlays.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
